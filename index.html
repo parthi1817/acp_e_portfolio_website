@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parthiban S | 2D Graphics Editor E-Portfolio</title>
+    <meta name="description" content="E-Portfolio of Parthiban S showcasing the C-based Menu Driven 2D Graphics Editor project. B.Tech in Artificial Intelligence & Machine Learning, Reva University.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Animated Glowing Background Blobs -->
+    <div class="blob-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Navigation Header for Mobile -->
+    <header class="mobile-header">
+        <div class="logo">
+            <span class="text-accent">PS</span>.Dev
+        </div>
+        <button class="nav-toggle" aria-label="Toggle Menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </header>
+
+    <!-- Sidebar Layout (Navigation & Quick Profile) -->
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <div class="brand-logo">
+                <i class="fa-solid fa-compass-drafting text-gradient"></i>
+            </div>
+            <div class="brand-text">
+                <h2>Parthiban S</h2>
+                <p>B.Tech AI & ML Student</p>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+            <ul>
+                <li><a href="#hero" class="nav-link active"><i class="fa-solid fa-house"></i> <span>Home</span></a></li>
+                <li><a href="#about" class="nav-link"><i class="fa-solid fa-user-graduate"></i> <span>About Me</span></a></li>
+                <li><a href="#overview" class="nav-link"><i class="fa-solid fa-circle-info"></i> <span>Overview</span></a></li>
+                <li><a href="#technologies" class="nav-link"><i class="fa-solid fa-microchip"></i> <span>Technologies</span></a></li>
+                <li><a href="#architecture" class="nav-link"><i class="fa-solid fa-sitemap"></i> <span>Architecture</span></a></li>
+                <li><a href="#features" class="nav-link"><i class="fa-solid fa-list-check"></i> <span>Features</span></a></li>
+                <li><a href="#algorithms" class="nav-link"><i class="fa-solid fa-calculator"></i> <span>Algorithms</span></a></li>
+                <li><a href="#implementation" class="nav-link"><i class="fa-solid fa-code"></i> <span>Implementation</span></a></li>
+                <li><a href="#demo" class="nav-link"><i class="fa-solid fa-terminal"></i> <span>Interactive Demo</span></a></li>
+                <li><a href="#outcomes" class="nav-link"><i class="fa-solid fa-lightbulb"></i> <span>Learning Outcomes</span></a></li>
+                <li><a href="#future" class="nav-link"><i class="fa-solid fa-rocket"></i> <span>Future Plans</span></a></li>
+                <li><a href="#contact" class="nav-link"><i class="fa-solid fa-envelope"></i> <span>Contact</span></a></li>
+            </ul>
+        </nav>
+
+        <div class="sidebar-footer">
+            <p>Reva University • Sem 2</p>
+            <p class="location-tag"><i class="fa-solid fa-location-dot"></i> Bangalore, India</p>
+        </div>
+    </aside>
+
+    <!-- Main Content Wrapper -->
+    <main class="main-content">
+
+        <!-- 1. HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="hero-grid">
+                <div class="hero-text-content">
+                    <div class="badge">B.Tech Semester 2 Portfolio</div>
+                    <h1 class="hero-title">
+                        Menu Driven <br>
+                        <span class="text-gradient">2D Graphics Editor</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        An optimized command-line raster graphics editor built in standard C, featuring low-level drawing algorithms, memory-efficient object databases, and dynamic canvas rendering.
+                    </p>
+                    <div class="hero-cta-group">
+                        <a href="#demo" class="btn btn-primary"><i class="fa-solid fa-play"></i> Launch Live Simulator</a>
+                        <a href="#overview" class="btn btn-secondary"><i class="fa-solid fa-arrow-down"></i> Explore Project Details</a>
+                    </div>
+                </div>
+
+                <!-- Metrics Card Grid -->
+                <div class="hero-metrics-container">
+                    <div class="glass-card metrics-card-wrapper">
+                        <div class="card-glow"></div>
+                        <h3 class="metrics-title">Project Specifications</h3>
+                        <div class="metrics-grid">
+                            <div class="metric-item">
+                                <span class="metric-value">C</span>
+                                <span class="metric-label">Language</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-value">40 &times; 80</span>
+                                <span class="metric-label">Canvas Size</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-value">100</span>
+                                <span class="metric-label">Max Objects</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-value">4</span>
+                                <span class="metric-label">Shapes</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-value">2</span>
+                                <span class="metric-label">Algorithms</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-value">GCC</span>
+                                <span class="metric-label">Compiler</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. ABOUT ME SECTION -->
+        <section id="about" class="scroll-section">
+            <div class="section-header">
+                <span class="section-tag">01 / Profile</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="glass-card about-card">
+                <div class="card-glow"></div>
+                <div class="about-grid">
+                    <div class="about-info">
+                        <h3>Parthiban S</h3>
+                        <p class="about-meta">B.Tech in Artificial Intelligence & Machine Learning</p>
+                        <p class="about-institution"><i class="fa-solid fa-school"></i> Reva University, Bangalore</p>
+                        
+                        <p class="about-description">
+                            I am an aspiring Artificial Intelligence and Machine Learning engineer currently in my second semester at Reva University. My passion lies in understanding how computational systems operate from the absolute ground up. 
+                        </p>
+                        <p class="about-description">
+                            This project represents my first exploration into systems programming, raster graphics conversion, and algorithmic optimization. By building a menu-driven vector-to-raster editor in pure C, I bridged the gap between pure mathematics (coordinate geometry) and execution constraints in system memory.
+                        </p>
+                        
+                        <div class="skills-mini-list">
+                            <span class="skill-tag">Systems Programming</span>
+                            <span class="skill-tag">Algorithmic Logic</span>
+                            <span class="skill-tag">Data Abstraction</span>
+                            <span class="skill-tag">AI/ML Fundamentals</span>
+                        </div>
+                    </div>
+                    
+                    <div class="about-card-right">
+                        <div class="academic-focus">
+                            <div class="focus-item">
+                                <i class="fa-solid fa-brain text-accent"></i>
+                                <div>
+                                    <h4>AI & ML Specialty</h4>
+                                    <p>Focusing on computer vision, linear algebra, and rasterization logic.</p>
+                                </div>
+                            </div>
+                            <div class="focus-item">
+                                <i class="fa-solid fa-code-branch text-accent"></i>
+                                <div>
+                                    <h4>Algorithmic Approach</h4>
+                                    <p>Passionate about mapping complex continuous mathematical models into discrete terminal spaces.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. PROJECT OVERVIEW SECTION -->
+        <section id="overview" class="scroll-section">
+            <div class="section-header">
+                <span class="section-tag">02 / Introduction</span>
+                <h2 class="section-title">Project Overview</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="overview-grid">
+                <div class="glass-card overview-main">
+                    <div class="card-glow"></div>
+                    <h3>Menu Driven 2D Graphics Editor</h3>
+                    <p>
+                        The Menu Driven 2D Graphics Editor is a CLI-based application designed to construct, modify, store, and render geometric vector shapes onto a discrete raster canvas. Built entirely using standard C, the application uses an in-memory 2D character array of size <strong>40 lines by 80 columns</strong> as its frame buffer.
+                    </p>
+                    <p>
+                        By maintaining a lightweight database of structures representing lines, rectangles, circles, and triangles, the editor keeps shape parameters independent of the rendering matrix. Whenever a shape is added, deleted, or modified, the automatic redraw engine flushes the canvas buffer, applies drawing algorithms to rasterize the database objects onto the character grid, and prints the result to the console window.
+                    </p>
+                    <div class="overview-highlights">
+                        <div class="highlight-box">
+                            <i class="fa-solid fa-memory text-accent"></i>
+                            <span>No dynamic memory leaks: Fixed-size structures allocate exactly 100 object slots.</span>
+                        </div>
+                        <div class="highlight-box">
+                            <i class="fa-solid fa-rotate-left text-accent"></i>
+                            <span>Non-destructive editing: Modify coordinate parameters without affecting other shapes.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="overview-sidebar">
+                    <div class="glass-card stats-sub-card">
+                        <h4>Core Design Constraints</h4>
+                        <ul class="constraints-list">
+                            <li>
+                                <div class="con-icon"><i class="fa-solid fa-maximize"></i></div>
+                                <div class="con-text">
+                                    <strong>Canvas Dimensions</strong>
+                                    <span>Fixed 40 &times; 80 coordinate grid. Aspect ratio adjusted by horizontal spacing.</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="con-icon"><i class="fa-solid fa-database"></i></div>
+                                <div class="con-text">
+                                    <strong>Struct Database</strong>
+                                    <span>Structured database storing ID, type, parameters, and display glyphs.</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="con-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                                <div class="con-text">
+                                    <strong>Input Validation</strong>
+                                    <span>Boundary-check functions preventing rendering crashes due to coordinates being out-of-bounds.</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. TECHNOLOGIES USED SECTION -->
+        <section id="technologies" class="scroll-section">
+            <div class="section-header">
+                <span class="section-tag">03 / Toolchain</span>
+                <h2 class="section-title">Technologies Used</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="tech-grid">
+                <div class="glass-card tech-card">
+                    <div class="tech-icon"><i class="fa-solid fa-c"></i></div>
+                    <h3>C Language</h3>
+                    <p>Leveraged C99 for procedural structure, fixed memory management, struct composition, and arrays.</p>
+                </div>
+                
+                <div class="glass-card tech-card">
+                    <div class="tech-icon"><i class="fa-solid fa-terminal"></i></div>
+                    <h3>GCC Compiler</h3>
+                    <p>Compiled and debugged using GCC under strict warning configurations (`-Wall -Wextra -std=c99`).</p>
+                </div>
+
+                <div class="glass-card tech-card">
+                    <div class="tech-icon"><i class="fa-solid fa-gears"></i></div>
+                    <h3>CLI Framework</h3>
+                    <p>Designed a clean command loop using terminal manipulation escape codes to refresh drawing states.</p>
+                </div>
+
+                <div class="glass-card tech-card">
+                    <div class="tech-icon"><i class="fa-solid fa-cubes"></i></div>
+                    <h3>Struct Databases</h3>
+                    <p>Organized application state with structured objects array mapping vector attributes to raster space.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. SYSTEM ARCHITECTURE SECTION -->
+        <section id="architecture" class="scroll-section">
+            <div class="section-header">
+                <span class="section-tag">04 / Engine Internals</span>
+                <h2 class="section-title">System Architecture</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="glass-card architecture-card">
+                <div class="card-glow"></div>
+                <h3>System Architecture & Data Flow</h3>
+                <p class="arch-description">
+                    The diagram below shows how commands from the Command Line Interface parse into coordinate and object records, storing shape configurations in the Object Database before rasterizing them onto the 40x80 canvas grid via Bresenham's and Midpoint Circle drawing routines.
+                </p>
+
+                <!-- Interactive SVG Architecture Diagram -->
+                <div class="svg-container">
+                    <svg viewBox="0 0 800 350" fill="none" xmlns="http://www.w3.org/2000/svg" class="arch-svg">
+                        <!-- Definitions for Gradients -->
+                        <defs>
+                            <linearGradient id="glow-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#00f2fe" />
+                                <stop offset="100%" stop-color="#4facfe" />
+                            </linearGradient>
+                            <linearGradient id="glow-purple" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#b155fc" />
+                                <stop offset="100%" stop-color="#f030c0" />
+                            </linearGradient>
+                            <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+                                <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.5"/>
+                            </filter>
+                        </defs>
+
+                        <!-- Nodes -->
+                        <!-- Input Layer -->
+                        <g class="node-group" id="node-input">
+                            <rect x="20" y="130" width="130" height="70" rx="10" fill="#1b253b" stroke="url(#glow-cyan)" stroke-width="1.5" filter="url(#shadow)"/>
+                            <text x="85" y="165" fill="#e2e8f0" font-family="Outfit" font-size="14" font-weight="600" text-anchor="middle">CLI Console</text>
+                            <text x="85" y="185" fill="#94a3b8" font-family="Plus Jakarta Sans" font-size="11" text-anchor="middle">User Input Loop</text>
+                        </g>
+
+                        <!-- CLI Parser -->
+                        <g class="node-group" id="node-parser">
+                            <rect x="200" y="130" width="130" height="70" rx="10" fill="#1b253b" stroke="url(#glow-cyan)" stroke-width="1.5" filter="url(#shadow)"/>
+                            <text x="265" y="165" fill="#e2e8f0" font-family="Outfit" font-size="14" font-weight="600" text-anchor="middle">Input Parser</text>
+                            <text x="265" y="185" fill="#94a3b8" font-family="Plus Jakarta Sans" font-size="11" text-anchor="middle">Syntax Validation</text>
+                        </g>
+
+                        <!-- Object DB -->
+                        <g class="node-group" id="node-db">
+                            <rect x="380" y="50" width="140" height="70" rx="10" fill="#1b253b" stroke="url(#glow-purple)" stroke-width="1.5" filter="url(#shadow)"/>
+                            <text x="450" y="85" fill="#e2e8f0" font-family="Outfit" font-size="14" font-weight="600" text-anchor="middle">Object DB</text>
+                            <text x="450" y="105" fill="#94a3b8" font-family="Plus Jakarta Sans" font-size="11" text-anchor="middle">Array of 100 Structs</text>
+                        </g>
+
+                        <!-- Drawing Algorithms -->
+                        <g class="node-group" id="node-alg">
+                            <rect x="380" y="210" width="140" height="70" rx="10" fill="#1b253b" stroke="url(#glow-cyan)" stroke-width="1.5" filter="url(#shadow)"/>
+                            <text x="450" y="245" fill="#e2e8f0" font-family="Outfit" font-size="14" font-weight="600" text-anchor="middle">Raster Engines</text>
+                            <text x="450" y="265" fill="#94a3b8" font-family="Plus Jakarta Sans" font-size="11" text-anchor="middle">Bresenham & Midpoint</text>
+                        </g>
+
+                        <!-- Canvas Framebuffer -->
+                        <g class="node-group" id="node-canvas">
+                            <rect x="580" y="130" width="140" height="70" rx="10" fill="#1b253b" stroke="url(#glow-purple)" stroke-width="1.5" filter="url(#shadow)"/>
+                            <text x="650" y="165" fill="#e2e8f0" font-family="Outfit" font-size="14" font-weight="600" text-anchor="middle">Canvas Buffer</text>
+                            <text x="650" y="185" fill="#94a3b8" font-family="Plus Jakarta Sans" font-size="11" text-anchor="middle">40x80 Grid Array</text>
+                        </g>
+
+                        <!-- Connectors (Arrows) -->
+                        <!-- Input -> Parser -->
+                        <path d="M 150 165 L 200 165" stroke="#00f2fe" stroke-width="2" fill="none" class="flow-line"/>
+                        <polygon points="200,165 192,160 192,170" fill="#00f2fe" />
+
+                        <!-- Parser -> DB (Add/Delete/Modify) -->
+                        <path d="M 330 150 L 380 100" stroke="#a78bfa" stroke-width="2" fill="none" class="flow-line"/>
+                        <polygon points="380,100 371,102 377,108" fill="#a78bfa" />
+
+                        <!-- Parser -> Alg (Redraw Trigger) -->
+                        <path d="M 330 180 L 380 230" stroke="#00f2fe" stroke-width="2" fill="none" class="flow-line"/>
+                        <polygon points="380,230 377,222 371,228" fill="#00f2fe" />
+
+                        <!-- DB -> Alg (Object Retrieval) -->
+                        <path d="M 450 120 L 450 210" stroke="#e879f9" stroke-width="2" stroke-dasharray="4" fill="none"/>
+                        <polygon points="450,210 445,202 455,202" fill="#e879f9" />
+
+                        <!-- Alg -> Canvas (Rasterization Writing) -->
+                        <path d="M 520 230 L 580 180" stroke="#00f2fe" stroke-width="2" fill="none" class="flow-line"/>
+                        <polygon points="580,180 571,182 577,188" fill="#00f2fe" />
+
+                        <!-- DB -> Canvas (Glyphs/Data) -->
+                        <path d="M 520 100 L 580 150" stroke="#a78bfa" stroke-width="2" fill="none" class="flow-line"/>
+                        <polygon points="580,150 577,142 571,148" fill="#a78bfa" />
+
+                        <!-- Canvas Output Redraw Loop -->
+                        <path d="M 650 130 C 650 60, 85 60, 85 130" stroke="#38bdf8" stroke-dasharray="5 5" stroke-width="1.5" fill="none"/>
+                        <polygon points="85,130 80,122 90,122" fill="#38bdf8" />
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. FEATURES SHOWCASE SECTION -->
+        <section id="features" class="scroll-section">
+            <div class="section-header">
+                <span class="section-tag">05 / Capabilities</span>
+                <h2 class="section-title">Features Showcase</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="features-grid">
+                <div class="glass-card feature-showcard">
+                    <div class="card-glow"></div>
+                    <div class="feature-icon-box"><i class="fa-solid fa-lines-leaning text-accent"></i></div>
+                    <h3>Raster Draw Utilities</h3>
+                    <p>Draw vector definitions with pixel accuracy. Line coordinate endpoints, bounding box vertices, and midpoint circles map onto indices of the discrete character buffer grid.</p>
+                    <ul class="feature-sublist">
+                        <li><strong>Line:</strong> Bresenham's optimization prevents float divisions.</li>
+                        <li><strong>Circle:</strong> 8-way symmetry via Midpoint tracking.</li>
+                        <li><strong>Rectangle & Triangle:</strong> Multi-line point connecting coordinates.</li>
+                    </ul>
+                </div>
+
+                <div class="glass-card feature-showcard">
+                    <div class="card-glow"></div>
+                    <div class="feature-icon-box"><i class="fa-solid fa-database text-accent"></i></div>
+                    <h3>Structured Object Database</h3>
+                    <p>The system stores shapes as metadata records using C structures. This decoupled design allows flexible geometry mutation without resetting memory canvas assets.</p>
+                    <ul class="feature-sublist">
+                        <li><strong>Unique Identifiers:</strong> Automated tracking assigns clean integer ID keys.</li>
+                        <li><strong>Non-Destructive Modifiers:</strong> Select shape by key and update points.</li>
+                        <li><strong>Safe Deletion:</strong> Dynamic element removal shift keeps indices sequential.</li>
+                    </ul>
+                </div>
+
+                <div class="glass-card feature-showcard">
+                    <div class="card-glow"></div>
+                    <div class="feature-icon-box"><i class="fa-solid fa-circle-check text-accent"></i></div>
+                    <h3>Validation & Verification</h3>
+                    <p>Engineered crash-proof controls. Boundaries check inputs to avoid out-of-bounds array faults in the underlying buffer structures.</p>
+                    <ul class="feature-sublist">
+                        <li><strong>Coordinate Guard:</strong> Constrains points to 0–79 (X) and 0–39 (Y).</li>
+                        <li><strong>Capacity Limits:</strong> Rejects creations exceeding 100 active objects.</li>
+                        <li><strong>Automatic Redraws:</strong> Automatically clears and draws shapes on edit commands.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. ALGORITHMS USED SECTION -->
+        <section id="algorithms" class="scroll-section">
+            <div class="section-header">
+                <span class="section-tag">06 / Core Mathematics</span>
+                <h2 class="section-title">Algorithms Used</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="algo-container">
+                <!-- Navigation Tabs -->
+                <div class="algo-tabs">
+                    <button class="algo-tab-btn active" data-tab="bresenham">Bresenham's Line Algorithm</button>
+                    <button class="algo-tab-btn" data-tab="midpoint">Midpoint Circle Algorithm</button>
+                </div>
+
+                <!-- Tab Contents -->
+                <div class="glass-card algo-content-card">
+                    <div class="card-glow"></div>
+                    
+                    <!-- Bresenham's Content -->
+                    <div id="bresenham" class="algo-tab-content active">
+                        <div class="algo-header">
+                            <h3>Bresenham's Line Algorithm</h3>
+                            <span class="algo-category">Complexity: O(N) | Arithmetic: Integer Only</span>
+                        </div>
+                        <p>
+                            Traditional line generation utilizes floating-point divisions ($y = mx + c$) which are extremely slow in systems programming. Bresenham's algorithm optimizes rendering by utilizing only integer addition and subtraction, evaluating decision parameter $D$ at each horizontal step.
+                        </p>
+                        <div class="algo-flex-cols">
+                            <div class="algo-math">
+                                <h4>Mathematical Logic</h4>
+                                <p>Initial decision parameter:</p>
+                                <div class="formula-block">
+                                    $$D_0 = 2\Delta y - \Delta x$$
+                                </div>
+                                <p>At each step, if $D > 0$:</p>
+                                <div class="formula-block">
+                                    $$y_{k+1} = y_k + 1$$
+                                    $$D_{k+1} = D_k + 2\Delta y - 2\Delta x$$
+                                </div>
+                                <p>If $D \le 0$:</p>
+                                <div class="formula-block">
+                                    $$y_{k+1} = y_k$$
+                                    $$D_{k+1} = D_k + 2\Delta y$$
+                                </div>
+                            </div>
+                            <div class="algo-visualizer-container">
+                                <h4>Raster Visualization</h4>
+                                <div class="algo-line-graph">
+                                    <!-- A mock grid representation -->
+                                    <div class="grid-pixel filled" style="grid-row: 5; grid-column: 1;"></div>
+                                    <div class="grid-pixel filled" style="grid-row: 5; grid-column: 2;"></div>
+                                    <div class="grid-pixel filled" style="grid-row: 4; grid-column: 3;"></div>
+                                    <div class="grid-pixel filled" style="grid-row: 3; grid-column: 4;"></div>
+                                    <div class="grid-pixel filled" style="grid-row: 3; grid-column: 5;"></div>
+                                    <div class="grid-pixel filled" style="grid-row: 2; grid-column: 6;"></div>
+                                    <div class="grid-pixel filled" style="grid-row: 1; grid-column: 7;"></div>
+                                    <!-- Helper lines showing actual math line vs pixel approximation -->
+                                    <div class="ideal-line-overlay"></div>
+                                </div>
+                                <span class="visualizer-legend">Stepping along $X$-axis and deciding $Y$ increment based on distance errors.</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Midpoint Circle Content -->
+                    <div id="midpoint" class="algo-tab-content">
+                        <div class="algo-header">
+                            <h3>Midpoint Circle Algorithm</h3>
+                            <span class="algo-category">Complexity: O(R) | 8-Way Symmetry Mapping</span>
+                        </div>
+                        <p>
+                            Renders circles using integer decision logic. Instead of computing $y = \pm\sqrt{r^2 - x^2}$ with expensive square root operations, it tracks the midpoint between candidate pixels to determine the closest point along the circumference. Using <strong>8-way symmetry</strong>, the engine computes points for one octant and mirrors them to all other seven octants.
+                        </p>
+                        <div class="algo-flex-cols">
+                            <div class="algo-math">
+                                <h4>Mathematical Logic</h4>
+                                <p>Initial decision parameter at $(0, r)$:</p>
+                                <div class="formula-block">
+                                    $$P_0 = \frac{5}{4} - r \approx 1 - r$$
+                                </div>
+                                <p>At each step, if $P < 0$:</p>
+                                <div class="formula-block">
+                                    $$x_{k+1} = x_k + 1$$
+                                    $$P_{k+1} = P_k + 2x_{k+1} + 1$$
+                                </div>
+                                <p>If $P \ge 0$:</p>
+                                <div class="formula-block">
+                                    $$x_{k+1} = x_k + 1,\ y_{k+1} = y_k - 1$$
+                                    $$P_{k+1} = P_k + 2x_{k+1} - 2y_{k+1} + 1$$
+                                </div>
+                            </div>
+                            <div class="algo-visualizer-container">
+                                <h4>Symmetry Mapping</h4>
+                                <div class="circle-symmetry-chart">
+                                    <svg viewBox="-60 -60 120 120" width="100%" height="100%">
+                                        <!-- Axis lines -->
+                                        <line x1="-50" y1="0" x2="50" y2="0" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+                                        <line x1="0" y1="-50" x2="0" y2="50" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+                                        <line x1="-35" y1="-35" x2="35" y2="35" stroke="rgba(255,255,255,0.1)" stroke-dasharray="2" stroke-width="1"/>
+                                        <line x1="-35" y1="35" x2="35" y2="-35" stroke="rgba(255,255,255,0.1)" stroke-dasharray="2" stroke-width="1"/>
+                                        <!-- Circle -->
+                                        <circle cx="0" cy="0" r="40" stroke="url(#glow-cyan)" stroke-width="1.5" fill="none"/>
+                                        <!-- Octant points -->
+                                        <circle cx="28" cy="-28" r="3" fill="#f030c0" title="(x, y)"/>
+                                        <circle cx="28" cy="28" r="3" fill="#00f2fe" title="(x, -y)"/>
+                                        <circle cx="-28" cy="28" r="3" fill="#00f2fe"/>
+                                        <circle cx="-28" cy="-28" r="3" fill="#00f2fe"/>
+                                        <circle cx="28" cy="-28" r="3" fill="#00f2fe"/>
+                                        <circle cx="12" cy="-38" r="3" fill="#b155fc"/>
+                                        <circle cx="38" cy="-12" r="3" fill="#b155fc"/>
+                                    </svg>
+                                </div>
+                                <span class="visualizer-legend">8-way symmetry draws 1 octant (highlighted in pink) and maps it to the other 7 coordinates.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. IMPLEMENTATION DETAILS SECTION -->
+        <section id="implementation" class="scroll-section">
+            <div class="section-header">
+                <span class="section-tag">07 / Source Code</span>
+                <h2 class="section-title">Implementation Details</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="glass-card impl-card">
+                <div class="card-glow"></div>
+                <h3>C Structure Definitions & Logic</h3>
+                <p>
+                    Below are key code implementations from the engine. The code uses custom structures for representation and encapsulates vector-to-raster rendering.
+                </p>
+
+                <!-- Code Switcher Tabs -->
+                <div class="code-tabs">
+                    <button class="code-tab-btn active" data-code="structs">Data Structures</button>
+                    <button class="code-tab-btn" data-code="linecode">Line Drawer (C)</button>
+                    <button class="code-tab-btn" data-code="circlecode">Circle Drawer (C)</button>
+                </div>
+
+                <div class="code-viewer-container">
+                    <!-- Structs Code -->
+                    <pre id="structs" class="code-block active"><code class="language-c"><span class="hljs-comment">// Structure defining bounding box parameters and shape types</span>
+<span class="hljs-keyword">typedef</span> <span class="hljs-keyword">enum</span> {
+    SHAPE_LINE,
+    SHAPE_RECTANGLE,
+    SHAPE_CIRCLE,
+    SHAPE_TRIANGLE
+} <span class="hljs-type">ShapeType</span>;
+
+<span class="hljs-keyword">typedef</span> <span class="hljs-keyword">struct</span> {
+    <span class="hljs-type">int</span> id;
+    <span class="hljs-type">ShapeType</span> type;
+    <span class="hljs-type">int</span> x1, y1;  <span class="hljs-comment">// Starting coordinate or Center X</span>
+    <span class="hljs-type">int</span> x2, y2;  <span class="hljs-comment">// Ending coordinate or Radius (for circle)</span>
+    <span class="hljs-type">int</span> x3, y3;  <span class="hljs-comment">// Third point (specifically for Triangles)</span>
+    <span class="hljs-type">char</span> glyph;  <span class="hljs-comment">// The character symbol used for drawing ('#', '*', etc.)</span>
+    <span class="hljs-type">int</span> active;  <span class="hljs-comment">// Status flag (1: Active, 0: Deleted)</span>
+} <span class="hljs-type">Object</span>;
+
+<span class="hljs-comment">// Global Database & Canvas definitions</span>
+<span class="hljs-meta">#<span class="hljs-keyword">define</span> MAX_OBJECTS 100</span>
+<span class="hljs-meta">#<span class="hljs-keyword">define</span> ROWS 40</span>
+<span class="hljs-meta">#<span class="hljs-keyword">define</span> COLS 80</span>
+
+<span class="hljs-type">Object</span> db[MAX_OBJECTS];
+<span class="hljs-type">char</span> canvas[ROWS][COLS];</code></pre>
+
+                    <!-- Line Code -->
+                    <pre id="linecode" class="code-block"><code class="language-c"><span class="hljs-comment">// Bresenham's Integer Line Drawing Implementation</span>
+<span class="hljs-type">void</span> <span class="hljs-title function_">draw_line</span><span class="hljs-params">(<span class="hljs-type">int</span> x1, <span class="hljs-type">int</span> y1, <span class="hljs-type">int</span> x2, <span class="hljs-type">int</span> y2, <span class="hljs-type">char</span> glyph)</span> {
+    <span class="hljs-type">int</span> dx = abs(x2 - x1), sx = x1 < x2 ? <span class="hljs-number">1</span> : <span class="hljs-number">-1</span>;
+    <span class="hljs-type">int</span> dy = -abs(y2 - y1), sy = y1 < y2 ? <span class="hljs-number">1</span> : <span class="hljs-number">-1</span>;
+    <span class="hljs-type">int</span> err = dx + dy, e2;
+
+    <span class="hljs-keyword">while</span> (<span class="hljs-number">1</span>) {
+        <span class="hljs-comment">// Boundary validation checks before buffer writing</span>
+        <span class="hljs-keyword">if</span> (x1 >= <span class="hljs-number">0</span> && x1 < COLS && y1 >= <span class="hljs-number">0</span> && y1 < ROWS) {
+            canvas[y1][x1] = glyph;
+        }
+        <span class="hljs-keyword">if</span> (x1 == x2 && y1 == y2) <span class="hljs-keyword">break</span>;
+        e2 = <span class="hljs-number">2</span> * err;
+        <span class="hljs-keyword">if</span> (e2 >= dy) { err += dy; x1 += sx; }
+        <span class="hljs-keyword">if</span> (e2 <= dx) { err += dx; y1 += sy; }
+    }
+}</code></pre>
+
+                    <!-- Circle Code -->
+                    <pre id="circlecode" class="code-block"><code class="language-c"><span class="hljs-comment">// Draw symmetrical pixels in 8 octants</span>
+<span class="hljs-type">void</span> <span class="hljs-title function_">draw_circle_points</span><span class="hljs-params">(<span class="hljs-type">int</span> cx, <span class="hljs-type">int</span> cy, <span class="hljs-type">int</span> x, <span class="hljs-type">int</span> y, <span class="hljs-type">char</span> glyph)</span> {
+    <span class="hljs-type">int</span> px[] = {cx+x, cx-x, cx+x, cx-x, cx+y, cx-y, cx+y, cx-y};
+    <span class="hljs-type">int</span> py[] = {cy+y, cy+y, cy-y, cy-y, cy+x, cy+x, cy-x, cy-x};
+    <span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> i = <span class="hljs-number">0</span>; i < <span class="hljs-number">8</span>; i++) {
+        <span class="hljs-keyword">if</span> (px[i] >= <span class="hljs-number">0</span> && px[i] < COLS && py[i] >= <span class="hljs-number">0</span> && py[i] < ROWS) {
+            canvas[py[i]][px[i]] = glyph;
+        }
+    }
+}
+
+<span class="hljs-comment">// Midpoint Circle Algorithm</span>
+<span class="hljs-type">void</span> <span class="hljs-title function_">draw_circle</span><span class="hljs-params">(<span class="hljs-type">int</span> cx, <span class="hljs-type">int</span> cy, <span class="hljs-type">int</span> r, <span class="hljs-type">char</span> glyph)</span> {
+    <span class="hljs-type">int</span> x = <span class="hljs-number">0</span>, y = r;
+    <span class="hljs-type">int</span> d = <span class="hljs-number">3</span> - <span class="hljs-number">2</span> * r;
+    draw_circle_points(cx, cy, x, y, glyph);
+    <span class="hljs-keyword">while</span> (y >= x) {
+        x++;
+        <span class="hljs-keyword">if</span> (d > <span class="hljs-number">0</span>) {
+            y--;
+            d = d + <span class="hljs-number">4</span> * (x - y) + <span class="hljs-number">10</span>;
+        } <span class="hljs-keyword">else</span> {
+            d = d + <span class="hljs-number">4</span> * x + <span class="hljs-number">6</span>;
+        }
+        draw_circle_points(cx, cy, x, y, glyph);
+    }
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. LIVE CONSOLE & CANVAS SIMULATOR -->
+        <section id="demo" class="scroll-section">
+            <div class="section-header">
+                <span class="section-tag">08 / Interactive Sandbox</span>
+                <h2 class="section-title">Live Simulator & Terminal</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="sandbox-intro-card glass-card">
+                <div class="card-glow"></div>
+                <div class="sandbox-flex">
+                    <div class="sandbox-descr">
+                        <h3>Interactive CLI Simulator</h3>
+                        <p>
+                            Experience the <strong>Menu Driven 2D Graphics Editor</strong> exactly as it functions inside a C program compiling in GCC. 
+                            You can type CLI commands directly into the terminal block or trigger automated demo macros to paint complex geometry directly onto the raster text canvas array.
+                        </p>
+                    </div>
+                    <div class="sandbox-presets">
+                        <span class="preset-label">Macro Demos:</span>
+                        <div class="preset-buttons">
+                            <button class="btn btn-preset" onclick="runPreset('house')"><i class="fa-solid fa-house-chimney"></i> Vector House</button>
+                            <button class="btn btn-preset" onclick="runPreset('circles')"><i class="fa-solid fa-circle-nodes"></i> Concentric Radials</button>
+                            <button class="btn btn-preset" onclick="runPreset('grid')"><i class="fa-solid fa-border-all"></i> Geometric Mesh</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="terminal-canvas-container">
+                <!-- Left Column: Canvas display (HTML block imitating character output) -->
+                <div class="canvas-panel glass-card">
+                    <div class="panel-header">
+                        <div class="window-dot red"></div>
+                        <div class="window-dot yellow"></div>
+                        <div class="window-dot green"></div>
+                        <span class="window-title">C Canvas Buffer (40 &times; 80 Character Matrix)</span>
+                        <span class="window-status" id="canvas-size-spec">Mode: Vector Redraw</span>
+                    </div>
+                    <div class="canvas-display-wrapper">
+                        <!-- Code rendering monospace characters -->
+                        <pre id="ascii-canvas-grid"></pre>
+                    </div>
+                    <div class="canvas-metrics-panel">
+                        <div class="metric-mini"><span>Active Objects:</span> <strong id="active-object-count">0</strong></div>
+                        <div class="metric-mini"><span>Last Draw Time:</span> <strong>~12ms</strong></div>
+                        <div class="metric-mini"><span>Boundary Limit:</span> <strong>Safe (40x80)</strong></div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive Console Command Line -->
+                <div class="terminal-panel glass-card">
+                    <div class="panel-header">
+                        <i class="fa-solid fa-terminal text-accent"></i>
+                        <span class="window-title">GCC Compiled Console / CLI Shell</span>
+                        <button class="btn-clear-term" onclick="clearTerminalLog()" title="Clear Terminal Logs"><i class="fa-solid fa-trash-can"></i></button>
+                    </div>
+                    <div class="terminal-log-output" id="terminal-screen">
+                        <p class="term-line-system">===================================================</p>
+                        <p class="term-line-system">   MENU DRIVEN 2D GRAPHICS EDITOR v1.0.4 (GCC)</p>
+                        <p class="term-line-system">   B.Tech AIML (Semester 2) - Reva University</p>
+                        <p class="term-line-system">===================================================</p>
+                        <p class="term-line-system">Type 'help' to print list of shapes and commands.</p>
+                        <p class="term-line-system">Ready for coordinates...</p>
+                    </div>
+                    <div class="terminal-input-row">
+                        <span class="terminal-prompt">&gt;</span>
+                        <input type="text" id="terminal-cli-input" placeholder="add line 10 10 70 30 or select presets..." autocomplete="off" />
+                        <button class="btn btn-send-command" onclick="submitTerminalCommand()"><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. LEARNING OUTCOMES SECTION -->
+        <section id="outcomes" class="scroll-section">
+            <div class="section-header">
+                <span class="section-tag">09 / Takeaways</span>
+                <h2 class="section-title">Learning Outcomes</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="outcomes-grid">
+                <div class="glass-card outcome-card">
+                    <div class="outcome-num">01</div>
+                    <h3>Low-Level Rasterization</h3>
+                    <p>Learned how continuous vectors translate into discrete pixels on a screen coordinate grid using Bresenham's and Midpoint formulations.</p>
+                </div>
+
+                <div class="glass-card outcome-card">
+                    <div class="outcome-num">02</div>
+                    <h3>Structured Memory Design</h3>
+                    <p>Engineered data structures using array allocations and structures to build an object database without leaks.</p>
+                </div>
+
+                <div class="glass-card outcome-card">
+                    <div class="outcome-num">03</div>
+                    <h3>CLI State Architecture</h3>
+                    <p>Designed a clean command loop, inputs parser, validation checks, and automatic refresh mechanisms.</p>
+                </div>
+
+                <div class="glass-card outcome-card">
+                    <div class="outcome-num">04</div>
+                    <h3>Algorithmic Efficiency</h3>
+                    <p>Explored computational efficiency gains, replacing expensive floating-point equations with integer math operations.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 11. FUTURE ENHANCEMENTS SECTION -->
+        <section id="future" class="scroll-section">
+            <div class="section-header">
+                <span class="section-tag">10 / Future Plans</span>
+                <h2 class="section-title">Future Enhancements</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="future-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-badge"><i class="fa-solid fa-fill-drip"></i></div>
+                    <div class="glass-card timeline-card">
+                        <div class="card-glow"></div>
+                        <h4>Phase 1: Boundary Fills</h4>
+                        <p>Implement Flood Fill and Boundary Fill algorithms to allow shading and solid rendering within closed geometries.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-badge"><i class="fa-solid fa-file-export"></i></div>
+                    <div class="glass-card timeline-card">
+                        <div class="card-glow"></div>
+                        <h4>Phase 2: File Persistence</h4>
+                        <p>Write serialization methods to save vector coordinate tables to disk files and load drawings dynamically.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-badge"><i class="fa-solid fa-desktop"></i></div>
+                    <div class="glass-card timeline-card">
+                        <div class="card-glow"></div>
+                        <h4>Phase 3: GUI Transition</h4>
+                        <p>Port the drawing core from the terminal ASCII output onto a graphical environment using SDL2 or Raylib in C.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 12. CONTACT SECTION -->
+        <section id="contact" class="scroll-section">
+            <div class="section-header">
+                <span class="section-tag">11 / Connect</span>
+                <h2 class="section-title">Contact</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Info cards -->
+                <div class="contact-info-panel">
+                    <div class="glass-card contact-detail-card">
+                        <i class="fa-solid fa-graduation-cap detail-icon"></i>
+                        <div>
+                            <h4>Academic Institution</h4>
+                            <p>B.Tech in Artificial Intelligence & Machine Learning</p>
+                            <p class="institution-sub">Reva University, Bangalore, India</p>
+                        </div>
+                    </div>
+
+                    <div class="glass-card contact-detail-card">
+                        <i class="fa-solid fa-envelope detail-icon"></i>
+                        <div>
+                            <h4>Direct Email</h4>
+                            <p><a href="mailto:parthiban.s@example.com">parthiban.s@example.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="glass-card contact-detail-card">
+                        <i class="fa-brands fa-github detail-icon"></i>
+                        <div>
+                            <h4>GitHub Profiles</h4>
+                            <p><a href="https://github.com" target="_blank">github.com/parthibans-reva</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-panel glass-card">
+                    <div class="card-glow"></div>
+                    <h3>Send a Message</h3>
+                    <form id="portfolio-contact-form" onsubmit="handleFormSubmit(event)">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="form-name">Name</label>
+                                <input type="text" id="form-name" required placeholder="John Doe" autocomplete="name" />
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Email</label>
+                                <input type="email" id="form-email" required placeholder="john@example.com" autocomplete="email" />
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-subject">Subject</label>
+                            <input type="text" id="form-subject" required placeholder="Project Inquiry / Feedback" />
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message">Message</label>
+                            <textarea id="form-message" rows="5" required placeholder="Your message here..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit-form">
+                            <span id="btn-submit-text">Send Message</span> 
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    <div id="form-feedback-message" class="form-feedback"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <p>&copy; 2026 Parthiban S. All Rights Reserved. Built for B.Tech AIML academic display.</p>
+            <p class="footer-sub">Reva University, Bangalore • School of Computing and Information Technology</p>
+        </footer>
+    </main>
+
+    <!-- MathJax for rendering math formulas in equations -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']]
+            },
+            svg: {
+                fontCache: 'global'
+            }
+        };
+    </script>
+    <script type="text/javascript" id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
